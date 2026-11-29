@@ -198,6 +198,7 @@ button, summary, input[type="range"] { -webkit-tap-highlight-color: transparent;
   line-height: 1.55;
 }
 .rest-card .big { font-family: var(--mono); font-size: 26px; margin-bottom: 8px; }
+.moves + .rest-card { margin-top: 16px; }
 
 .guide { display: flex; flex-direction: column; gap: 14px; }
 .guide-label {
@@ -446,8 +447,18 @@ const MOVES = {
       { scheme: "5 × 8", load: 32 }
     ]
   },
+  grip: {
+    name: "Handgrip hold",
+    cue: "30% of your best squeeze · alternate hands, 1 min rest",
+    steps: [
+      { scheme: "4 × 1 min", load: "30%" },
+      { scheme: "4 × 90 s", load: "30%" },
+      ...Array(MAX_LEVEL - 2).fill({ scheme: "4 × 2 min", load: "30%" })
+    ]
+  },
   wallsit: {
     name: "Wall sit",
+    cue: "2 min seated rest between holds",
     steps: [
       { scheme: "4 × 20 s", load: "bw", note: "slide ~20 cm down the wall, keep breathing" },
       { scheme: "4 × 30 s", load: "bw", note: "~20 cm down" },
@@ -494,13 +505,15 @@ const MOVES = {
 };
 
 const SESSIONS = {
-  A: { name: "Push · Swing · Pull", moves: ["pushup", "swing", "wallsit", "row", "carry", "deadbug"] },
+  A: { name: "Push · Swing · Pull", moves: ["pushup", "swing", "grip", "row", "carry", "deadbug"] },
   B: { name: "Pull · Hinge · Press", moves: ["board", "rdl", "stepup", "press", "bridge", "carry"] },
   C: { name: "Press · Hinge · Pull", moves: ["press", "staggered", "sitstand", "pushup", "getup", "row"] },
-  REST: { name: "walk and rest" }
+  REST: { name: "walk and rest" },
+  HOLD: { name: "walk and wall sit", moves: ["wallsit"] }
 };
 
 const WEEKDAY_PLAN = ["REST", "A", "REST", "B", "REST", "C", "REST"];
+const HOLD_DAYS = [0, 2, 4];
 
 const state = {
   day: new Date().getDay(),
@@ -555,6 +568,18 @@ function isTrainingDay() {
   return state.session !== "REST";
 }
 
+function isHoldDay() {
+  return !isTrainingDay() && HOLD_DAYS.includes(state.day);
+}
+
+function restSession() {
+  return isHoldDay() ? SESSIONS.HOLD : SESSIONS.REST;
+}
+
+function currentSession() {
+  return isTrainingDay() ? SESSIONS[state.session] : restSession();
+}
+
 function nextSession() {
   const now = new Date();
   for (let i = 1; i <= 7; i++) {
@@ -567,14 +592,23 @@ function nextSession() {
   }
 }
 
+function isBellLoad(load) {
+  return load !== "bw" && !String(load).endsWith("%");
+}
+
 function chipClass(load) {
-  if (load === "bw") return "chip-bw";
+  if (!isBellLoad(load)) return "chip-bw";
   const heaviest = Math.max(...String(load).split("+").map(Number));
   return `chip-${heaviest}`;
 }
 
 function chipLabel(load) {
-  return load === "bw" ? "BW" : `${load}kg`;
+  if (load === "bw") return "BW";
+  return isBellLoad(load) ? `${load}kg` : load;
+}
+
+function noteFor(move, step) {
+  return [step.note, move.cue].filter(Boolean).join(" · ");
 }
 
 function adjustControls(key) {
@@ -589,7 +623,8 @@ function adjustControls(key) {
 function moveRow(key) {
   const move = MOVES[key];
   const step = move.steps[levelFor(key) - 1];
-  const note = step.note ? `<span class="move-note">${step.note}</span>` : "";
+  const text = noteFor(move, step);
+  const note = text ? `<span class="move-note">${text}</span>` : "";
   return `<li data-move="${key}">
     <span><span class="move-name">${move.name}</span>${note}${adjustControls(key)}</span>
     <span class="scheme">${step.scheme}<span class="chip ${chipClass(step.load)}">${chipLabel(step.load)}</span></span>
@@ -597,7 +632,7 @@ function moveRow(key) {
 }
 
 function movesList(session) {
-  return `<ul class="moves">${session.moves.map(moveRow).join("")}</ul>`;
+  return session.moves ? `<ul class="moves">${session.moves.map(moveRow).join("")}</ul>` : "";
 }
 
 function guideSection(label, text, span) {
@@ -608,14 +643,16 @@ function restCard() {
   const next = nextSession();
   const when = next.date.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
   return `<div class="rest-card guide">
-    <div class="big">${SESSIONS.REST.name}</div>
+    <div class="big">${restSession().name}</div>
     <p class="next">next session: ${next.key} · ${when}</p>
     ${guideSection("the walk",
       "30–45 minutes, flat ground, easy pace — you should be able to talk, or breathe through the nose, the whole way. Start around 5,000 steps and, over months, add minutes (never speed) toward 7–8k. One longer walk a week is a bonus. This walk is the day's training; walks on session days are an optional easy bonus. If knees grumble, trim walk minutes before touching sessions.", true)}
+    ${guideSection("daily holds",
+      "Five minutes, every day, lying down. Quad set: leg straight, tighten the thigh, press the knee down, 10 × 5–10 s per side. Side-lying leg hold: top leg lifted a foot, toes forward, 5 × 10 s per side. Breathe throughout. These are for the knees; the wall sit is for blood pressure — do it after the walk, when the legs are warm.", true)}
     ${guideSection("the program",
-      "Three short sessions a week on non-consecutive days. Each is six slots — push, hinge, pull, legs, carry, core — a few easy sets each, ~35 min with warm-up. Every set ends with 2–3 clean reps left. Miss days freely; nothing is ruined, just do the next letter.")}
+      "Three short sessions a week on non-consecutive days. Each is six slots — push, hinge, pull, legs or grip, carry, core — a few easy sets each, ~35 min with warm-up. Every set ends with 2–3 clean reps left. The wall sit lives on three of the rest days. Miss days freely; nothing is ruined, just do the next letter.")}
     ${guideSection("the dial",
-      "One dial moves the whole program. Go up one level when the last two sessions both felt silly-light — last rep like the first, breathing calm. Go down after a break, a rough week, or cranky knees. If one move lags — knees, a shoulder — nudge just that row with its − / +; it stays that far from the dial as the dial moves. The dial has no pride and no schedule.")}
+      "One dial moves the whole program. Go up one level when the last two sessions both felt silly-light — last rep like the first, breathing calm. Go down after a break, a rough week, or cranky knees. If one move lags — knees, a shoulder — nudge just that row with its − / +; it stays that far from the dial as the dial moves. The wall sit is the exception: nudge it with + toward 4 × 2 min as fast as the knees allow. The dial has no pride and no schedule.")}
     ${guideSection("progress",
       "Progress lives in the dial, not the calendar. Level 1 is deliberately too easy; level 10 is everything the bells and the board allow. Months per level is the plan working, not stalling. Sessions feeling easy is correct — the loads creep up underneath.")}
     ${guideSection("when stale",
@@ -639,7 +676,7 @@ function renderHeader() {
   const fmt = { weekday: "long", month: "short", day: "numeric" };
   document.getElementById("date").textContent = new Date().toLocaleDateString("en-GB", fmt);
   document.getElementById("letter").textContent = isTrainingDay() ? state.session : "R";
-  document.getElementById("name").textContent = SESSIONS[state.session].name;
+  document.getElementById("name").textContent = currentSession().name;
 }
 
 const WEEK_ORDER = [1, 2, 3, 4, 5, 6, 0];
@@ -675,7 +712,7 @@ function renderWarmup() {
 }
 
 function renderContent() {
-  return isTrainingDay() ? movesList(SESSIONS[state.session]) : restCard();
+  return isTrainingDay() ? movesList(currentSession()) : movesList(restSession()) + restCard();
 }
 
 function render() {
