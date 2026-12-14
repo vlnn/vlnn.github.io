@@ -5,7 +5,7 @@ tags: [book]
 brain-id: 4b6d9636-11c3-416d-9a5e-94327bf01ec9
 ---
 
-![](http://localhost:11522/api/notes-images/518da51a-9ba2-4b39-8448-89237461fe93/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiI1MzgzMmZlNi1lNTUyLTRjNTctODJkYy03ZDA5MTg4N2VjM2EiLCJuYmYiOjE3OTcyMjkzMDIsImV4cCI6MTc5NzIzMjkwMiwiaWF0IjoxNzk3MjI5MzAyfQ.WaxshtKD6dW79h2L5fYuCD7gg7fA2rvgHvMaglPxqNg/944d6274-5d08-46b6-a678-2985d8c2335d.png)
+![](../static/brain/misto-v-kolodiazi/944d6274-5d08-46b6-a678-2985d8c2335d.png)
 
 I listened to this book in Ukrainian, and it was quite an experience. The biggest one, of course, is the calculated contrast between the slow start of the book and the spiraling finish — where conceptually new ideas just rain down on the reader. It's not bad, but unusual for classic [Sci-fi](scifi.md). Also, the open ending was a bit too open for my liking.
 
