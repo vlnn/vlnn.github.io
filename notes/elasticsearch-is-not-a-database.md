@@ -13,6 +13,6 @@ But it is also supports [HNSW graphs](hnsw-graphs.md), [BKD trees](bkd-trees.md)
 
 - [Inverted Index](inverted-index.md)
 - [Doc values](doc-values.md)
-- [HNSW graphs](hnsw-graphs.md)
 - [BKD trees](bkd-trees.md)
+- [HNSW graphs](hnsw-graphs.md)
 

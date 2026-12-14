@@ -14,6 +14,6 @@ It consists of two parts:
 ## Related
 
 - [Working Memory](working-memory.md)
-- [Intrinsic Load](intrinsic-load.md)
 - [Extraneous Load](extraneous-load.md)
+- [Intrinsic Load](intrinsic-load.md)
 

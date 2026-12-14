@@ -1,7 +1,7 @@
 ---
 title: Oldschool Is Closed or Q/KDB are fun, strange and crazy
 date: 2026-07-30
-tags: [apl, k]
+brain-id: c40b4e91-66f7-43c9-a921-374cfe1d9abd
 ---
 
 <https://lv1.sh/> is another layer of crazyness that seems to be normal for k/q language for decades. Also beware, this link was [removed on lobste.rs](gatekeeping-at-lobste-rs.md)

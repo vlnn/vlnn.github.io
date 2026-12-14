@@ -35,8 +35,8 @@ The tick prefix means pointer  (`'menu`, `'color`, `'twos`), the tick suffix dis
 ## Related
 
 - [Example of Chuck Moore's FORTH code](example-of-chuck-moore-s-forth-code.md)
-- [Arthur Whitney](arthur-whitney.md)
 - [Whitney's Incunabulum](whitney-s-incunabulum.md)
 - [C.H. Ting](c-h-ting.md)
 - [Jeff Fox](jeff-fox.md)
+- [Arthur Whitney](arthur-whitney.md)
 

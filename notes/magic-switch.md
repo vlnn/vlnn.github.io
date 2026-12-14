@@ -30,6 +30,6 @@ I still have that switch in my basement. Maybe I'm silly, but I usually keep it 
 ## Related
 
 - [MIT AI Lab](mit-ai-lab.md)
-- [Richard Greenblatt](richard-greenblatt.md)
 - [David A. Moon](david-a-moon.md)
+- [Richard Greenblatt](richard-greenblatt.md)
 

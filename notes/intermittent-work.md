@@ -13,6 +13,6 @@ In practice each session tends to yield real progress; an item that's touched re
 
 ## Related
 
-- [Little and Often](little-and-often.md)
 - [Demand-driven work](demand-driven-work.md)
+- [Little and Often](little-and-often.md)
 

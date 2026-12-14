@@ -11,7 +11,7 @@ Understanding, rather than problem solving, is the main challenge of learning [c
 
 ## Related
 
-- [Category theory takes a bird’s eye view of mathematics.](category-theory-takes-a-birds-eye-view-of-mathematics.md)
-- [Universal Property](universal-property.md)
 - [Category](category.md)
+- [Universal Property](universal-property.md)
+- [Category theory takes a bird’s eye view of mathematics.](category-theory-takes-a-birds-eye-view-of-mathematics.md)
 

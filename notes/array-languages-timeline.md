@@ -60,6 +60,6 @@ Seventy years of same idea: [notation as a tool of thought](notation-as-a-tool-o
 
 ## Related
 
-- [Oldschool Is Closed or Q/KDB are fun, strange and crazy](oldschool-is-closed.md)
 - [Roger Hui](roger-hui.md)
+- [Oldschool Is Closed or Q/KDB are fun, strange and crazy](oldschool-is-closed.md)
 

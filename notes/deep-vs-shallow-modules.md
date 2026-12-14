@@ -6,7 +6,7 @@ brain-id: dda46f62-b3be-417c-9243-0b9f5186effb
 
 This is architectural concept (coined by [John Ousterhout](john-ousterhout.md) in [The Philosophy of Software Design](the-philosophy-of-software-design.md) book) that pretty much contrasts modules with complex interfaces and simple implementations ([Shallow modules](shallow-modules.md)) to ones with simple interfaces and complex internals ([Deep modules](deep-modules.md)). [Deep modules](deep-modules.md) considered good, [shallow modules](shallow-modules.md) considered bad.
 
-![](../static/brain/deep-vs-shallow-modules/5b844df7-19d5-4c1b-8f0f-1d891929d311.png)
+![](http://localhost:11522/api/notes-images/518da51a-9ba2-4b39-8448-89237461fe93/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiI1MzgzMmZlNi1lNTUyLTRjNTctODJkYy03ZDA5MTg4N2VjM2EiLCJuYmYiOjE3OTcyMjkzMDIsImV4cCI6MTc5NzIzMjkwMiwiaWF0IjoxNzk3MjI5MzAyfQ.WaxshtKD6dW79h2L5fYuCD7gg7fA2rvgHvMaglPxqNg/5b844df7-19d5-4c1b-8f0f-1d891929d311.png)
 
 For example, it's easy to misapply saying that wrappers are bad, so decorators etc.
 

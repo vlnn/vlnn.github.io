@@ -14,6 +14,6 @@ In programming examples are Llm models, or [lazy](lazy-evaluation.md) sequence g
 
 - [System Architecture](system-architecture.md)
 - [Generator vs Amplifier dichotomy](generator-vs-amplifier-dichotomy.md)
-- [Creative people aren't much smarter than their competent peers](creative-persons-are-not-smarter-than-others.md)
 - [Lazy Evaluation](lazy-evaluation.md)
+- [Creative people aren't much smarter than their competent peers](creative-persons-are-not-smarter-than-others.md)
 

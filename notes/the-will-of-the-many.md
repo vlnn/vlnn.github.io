@@ -16,6 +16,6 @@ Also some themes a bit deeper than usual modern fiction gets into: e.g. [politic
 ## Related
 
 - [Mary Stewart](mary-stewart.md)
-- [Collective Responsibility](collective-responsibility.md)
 - [Political Guilt](political-guilt.md)
+- [Collective Responsibility](collective-responsibility.md)
 

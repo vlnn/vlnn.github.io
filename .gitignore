@@ -9,3 +9,4 @@ tools/__pycache__/
 vendor/node_modules/
 vendor/package-lock.json
 .brainsync.json
+._*

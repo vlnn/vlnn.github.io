@@ -17,6 +17,6 @@ System Architecture can described by [C4 model](c4-model.md), bundles of Archite
 
 ## Related
 
-- [C4 model](c4-model.md)
 - [Deep Vs Shallow Modules](deep-vs-shallow-modules.md)
+- [C4 model](c4-model.md)
 

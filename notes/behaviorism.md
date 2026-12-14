@@ -12,6 +12,6 @@ In short, [behaviorism](behaviorism.md) uses [positivist methodology](positivist
 ## Related
 
 - [Positivist Methodology](positivist-methodology.md)
-- [Operant Conditioning](operant-conditioning.md)
 - [Behavioral Evolution](behavioral-evolution-b0e26f96.md)
+- [Operant Conditioning](operant-conditioning.md)
 

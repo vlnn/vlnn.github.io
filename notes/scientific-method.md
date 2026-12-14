@@ -13,6 +13,6 @@ The scientific method is a systematic way of building reliable knowledge about t
 ## Related
 
 - [Falsifiability](falsifiability.md)
-- [Reproducibility](reproducibility.md)
 - [Evolutionary mismatch](evolutionary-mismatch.md)
+- [Reproducibility](reproducibility.md)
 

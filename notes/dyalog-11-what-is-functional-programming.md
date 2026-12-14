@@ -28,7 +28,7 @@ brain-id: 5ce446cc-9c2b-44ce-8985-35a389cb514a
 
 - [Referential transparency](referential-transparency.md)
 - [First-class Functions](first-class-functions.md)
+- [John Scholes](john-scholes.md)
 - [Functional Decomposition](functional-decomposition.md)
 - [Component Is Something You Understand](component-is-something-you-understand.md)
-- [John Scholes](john-scholes.md)
 

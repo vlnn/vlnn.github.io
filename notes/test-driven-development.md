@@ -30,8 +30,8 @@ Structuring of usually rather chaotic [Exploratory Programming](exploratory-prog
 - [False Negatives](false-negatives.md)
 - [Exploratory Programming](exploratory-programming.md)
 - [Speed of software development mainly depends on velocity of…](speed-of-software-development-mainly-depends-on-velocity-of.md)
-- [Productivity](productivity.md)
-- [Technical Debt](technical-debt.md)
 - [Safe Environment](safe-environment.md)
+- [Technical Debt](technical-debt.md)
+- [Productivity](productivity.md)
 - [Kluever Maneuver](kluever-maneuver.md)
 
