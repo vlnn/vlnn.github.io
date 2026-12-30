@@ -35,6 +35,6 @@ I stole the idea for this one from [this Andy Matuschak's note](https://notes.an
 - [Dyalog APL support in Emacs](dyalog-apl-support-in-emacs.md)
 - [Aubrey-Maturin series](aubrey-maturin-series.md)
 - [Memorization techniques](memorization-techniques.md)
-- [Topoi](topoi.md)
 - [Forth compiler for Z80](forth-compiler-for-z80.md)
+- [Topoi](topoi.md)
 

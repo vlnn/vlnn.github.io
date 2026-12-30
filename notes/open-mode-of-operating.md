@@ -20,6 +20,6 @@ Receipt of open mode:
 
 - [Humor](humor.md)
 - [Closed Mode of Operating](closed-mode-of-operating.md)
-- [Play is distinct from ordinary life both as to locality and duration](play-is-distinct-from-ordinary-life-both-as-to-locality-and.md)
 - [Creativity Is only Possible in the Open Mode](creativity-is-only-possible-in-the-open-mode.md)
+- [Play is distinct from ordinary life both as to locality and duration](play-is-distinct-from-ordinary-life-both-as-to-locality-and.md)
 

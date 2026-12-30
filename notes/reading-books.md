@@ -25,13 +25,14 @@ The year in the list is the year when I copied the book to my reader. I'm sure s
 - [СОЛпік](solpik.md) by [Олена Красносельська](olena-krasnoselska.md)
 - [Теплиця](teplytsia.md) by [Brian Aldiss](brian-aldiss.md)
 - [Айфельгайм](aifelhaim.md) by [Michael Flynn](michael-flynn.md)
-- [Ґарґантюа і Пантаґрюель](gargantiua-i-pantagriuel.md) by [Франсуа Рабле](fransua-rable.md)
++ [Ґарґантюа і Пантаґрюель](gargantiua-i-pantagriuel.md) by [Франсуа Рабле](fransua-rable.md)
 - [Do It Tomorrow](do-it-tomorrow.md) by [Mark Forster](mark-forster-bab8920c.md)
 + [Soldier of the Mist](soldier-of-the-mist.md)  by [Gene Wolfe](gene-wolfe.md)  (October 2026)
 - [Dauntless [Lost Fleet #1]](brain://api.thebrain.com/GqWNUaKbOUuESIkjdGH-kw/\_RhM05aq-E6LBo5vEdxMmA/DauntlessLostFleet1) by [Jack Campbell](jack-campbell.md)
 - [The Complete Rammer](the-complete-rammer.md) by [Larry Niven](larry-niven.md)
 + [Місто в колодязі](misto-v-kolodiazi.md) by [Льов Ян](lov-yan.md)
 + [Знищення/Annihilation](znyshchennia-annihilation.md) by [Jeff VanderMeer](jeff-vandermeer.md)
++ [Dissolution/Розгін](dissolution-rozghin.md) by [C. J. Sansom](c-j-sansom.md).<br>
 
 ## Related
 
@@ -69,4 +70,6 @@ The year in the list is the year when I copied the book to my reader. I'm sure s
 - [Олена Красносельська](olena-krasnoselska.md)
 - [Jeff VanderMeer](jeff-vandermeer.md)
 - [Знищення/Annihilation](znyshchennia-annihilation.md)
+- [C. J. Sansom](c-j-sansom.md)
+- [Dissolution/Розгін](dissolution-rozghin.md)
 

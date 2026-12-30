@@ -43,7 +43,6 @@ Clojure has an extremely simple syntax, but is hard to learn. The reason is conc
 - [literal data types](literal-data-types.md)
 - [Immutability by default](immutability.md)
 - [Records](records.md)
-- [Sequence Functions](sequence-functions.md)
 - [Metaprogramming](metaprogramming.md)
 - [Multimethods](multimethods.md)
 - [Dispatch](dispatch.md)
@@ -56,4 +55,5 @@ Clojure has an extremely simple syntax, but is hard to learn. The reason is conc
 - [Semantics](semantics.md)
 - [Named Functions](named-functions.md)
 - [Lazy Sequences](lazy-sequences.md)
+- [Sequence Functions](sequence-functions.md)
 
